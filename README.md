@@ -59,89 +59,10 @@ Let's connect and create something amazing! ✨
 ![](https://github-profile-trophy.vercel.app/?username=skp3214&theme=flat)
 
 ### 📈 Contribution Activity
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=skp3214&theme=tokyo-night&bg_color=1a1b27&color=70a5fd&line=bf91f3&point=38bdae&area=true&hide_border=true"/>
-
 
 <img src="https://raw.githubusercontent.com/skp3214/skp3214/output/snake.svg" alt="Snake animation" />
 
 <img src="https://raw.githubusercontent.com/skp3214/skp3214/output/pacman-contribution-graph.svg" alt="Pacman contribution graph" />
-
----
-
-### ⏱️ WakaTime Stats
-
-<!--START_SECTION:waka-->
-![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-557.78%20thousand%20lines%20of%20code-blue?style=flat)
-
-**🐱 My GitHub Data** 
-
-> 📦 319.2 kB Used in GitHub's Storage 
- > 
-> 🏆 141 Contributions in the Year 2026
- > 
-> 💼 Opted to Hire
- > 
-> 📜 47 Public Repositories 
- > 
-> 🔑 7 Private Repositories 
- > 
-**I'm a Night 🦉** 
-
-```text
-🌞 Morning                301 commits         ████░░░░░░░░░░░░░░░░░░░░░   17.05 % 
-🌆 Daytime                419 commits         ██████░░░░░░░░░░░░░░░░░░░   23.74 % 
-🌃 Evening                797 commits         ███████████░░░░░░░░░░░░░░   45.16 % 
-🌙 Night                  248 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.05 % 
-```
-📅 **I'm Most Productive on Monday** 
-
-```text
-Monday                   288 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.32 % 
-Tuesday                  270 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.30 % 
-Wednesday                194 commits         ███░░░░░░░░░░░░░░░░░░░░░░   10.99 % 
-Thursday                 286 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.20 % 
-Friday                   226 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.80 % 
-Saturday                 254 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.39 % 
-Sunday                   247 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.99 % 
-```
-
-
-📊 **This Week I Spent My Time On** 
-
-```text
-🕑︎ Time Zone: Asia/Kolkata
-
-💬 Programming Languages: 
-No Activity Tracked This Week
-
-🔥 Editors: 
-No Activity Tracked This Week
-
-🐱‍💻 Projects: 
-No Activity Tracked This Week
-```
-
-🤖 **AI Coding This Week** 
-
-```text
-No AI Coding Activity Tracked This Week
-```
-
-**I Mostly Code in Java** 
-
-```text
-Java                     12 repos            ██████░░░░░░░░░░░░░░░░░░░   23.53 % 
-TypeScript               9 repos             ████░░░░░░░░░░░░░░░░░░░░░   17.65 % 
-Kotlin                   7 repos             ███░░░░░░░░░░░░░░░░░░░░░░   13.73 % 
-HTML                     6 repos             ███░░░░░░░░░░░░░░░░░░░░░░   11.76 % 
-CSS                      3 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   05.88 % 
-```
-
-
-
-
- Last Updated on 25/10/2026 21:06:54 UTC
-<!--END_SECTION:waka-->
 
 ---
 
