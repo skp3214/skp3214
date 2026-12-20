@@ -4,13 +4,19 @@
 
 <img width="2879" height="746" alt="image" src="https://github.com/user-attachments/assets/65bb5423-958b-4775-8fa4-1d648357b236" />
 
-- 🔭 I'm a Full-Stack Developer who enjoys designing, developing, and deploying web applications
-- 🌱 Currently improving my skills in modern web technologies and backend systems
-- 💬 Ask me about JavaScript, Python, Java, APIs, and full-stack development
-- 👨‍💻 I love solving problems and turning ideas into working products
-- ⚡ Fun fact: I enjoy debugging as much as building 🚀
+💻 Software Engineer at Capgemini, passionate about building scalable, maintainable, and user-focused applications.
 
-Let's connect and create something amazing! ✨
+- 🔭 Working with **C#, ASP.NET Core, Entity Framework Core, Angular, and Microservices**.
+- 🌱 Exploring **Microsoft Azure, Cloud Computing, Generative AI, and Agentic AI**.
+- 💡 Interested in **Full-Stack Development, System Design, Backend Engineering, and AI-powered applications**.
+- 🛠️ Experienced with **JavaScript, React, Next.js, Node.js, Python, and REST APIs**.
+- 🚀 I enjoy transforming ideas into practical solutions, solving engineering challenges, and learning by building.
+
+### 🤝 Let's Connect!
+
+Always open to collaborating, exchanging ideas, and building something meaningful together.
+
+**Learn. Build. Innovate.** 🚀
 
 ## 🌐 Socials
 <table border="3" radius="20">
@@ -31,22 +37,40 @@ Let's connect and create something amazing! ✨
 # 💻 Languages and Tools
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=cpp,java,js,py,ts,go" height="50" alt="languages" />
+  <img src="https://skillicons.dev/icons?i=cs,cpp,java,js,py,ts,go" height="50" alt="languages" />
   &nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://skillicons.dev/icons?i=nextjs,react,redux,tailwind" height="50" alt="frontend" />
+  <img src="https://skillicons.dev/icons?i=angular,nextjs,react,redux,tailwind" height="50" alt="frontend" />
   &nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://skillicons.dev/icons?i=django,fastapi,nodejs,express,spring" height="50" alt="backend" />
+  <img src="https://skillicons.dev/icons?i=dotnet,django,fastapi,nodejs,express,spring" height="50" alt="backend" />
 </p>
 
 <p align="left">
   <img src="https://skillicons.dev/icons?i=mongodb,mysql,sqlite,postgres" height="50" alt="databases" />
   &nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://skillicons.dev/icons?i=git,gitlab,github,firebase,postman,docker,appwrite,redis,cloudflare,netlify,vercel,gcp" height="50" alt="tools" />
+  <img src="https://skillicons.dev/icons?i=git,gitlab,github,firebase,postman,azure,docker,appwrite,redis,cloudflare,netlify,vercel,gcp" height="50" alt="tools" />
 </p>
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=androidstudio,kotlin,gradle,firebase" height="50" alt="android" />
+  <img src="https://skillicons.dev/icons?i=vscode,androidstudio,kotlin,gradle,firebase" height="50" alt="android" />
 </p>
+
+<!-- <p align="left">
+  <img src="https://gitshine.com/skills?i=cs,cpp,java,js,py,ts,go" height="50" alt="languages" />
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://gitshine.com/skills?i=angular,nextjs,react,redux,tailwind" height="50" alt="frontend" />
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://gitshine.com/skills?i=dotnet,django,fastapi,nodejs,express,spring" height="50" alt="backend" />
+</p>
+
+<p align="left">
+  <img src="https://gitshine.com/skills?i=mongodb,mysql,sqlite,postgres" height="50" alt="databases" />
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://gitshine.com/skills?i=git,gitlab,github,firebase,postman,azure,docker,appwrite,redis,cloudflare,netlify,vercel,gcp" height="50" alt="tools" />
+</p>
+
+<p align="left">
+  <img src="https://gitshine.com/skills?i=vscode,androidstudio,kotlin,gradle,firebase" height="50" alt="android" />
+</p> -->
 
 ---
 
@@ -56,8 +80,7 @@ Let's connect and create something amazing! ✨
 ![](https://streak-stats.demolab.com?user=skp3214&theme=flag-india&hide_border=false)
 
 ## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=skp3214&theme=flat)
-
+![Trophies](https://gitshine.com/trophy?username=skp3214&theme=flat)
 ### 📈 Contribution Activity
 
 <img src="https://raw.githubusercontent.com/skp3214/skp3214/output/snake.svg" alt="Snake animation" />
